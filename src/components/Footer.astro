@@ -1,0 +1,179 @@
+---
+const year = new Date().getFullYear();
+---
+<footer class="footer">
+  <div class="container footer-container">
+    <div class="footer-col brand-col">
+      <h3><span class="text-primary">ACM</span> VJIT</h3>
+      <p class="brand-desc">Advancing Computing as a Science & Profession at Vidya Jyothi Institute of Technology.</p>
+    </div>
+    
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/about">About Us</a></li>
+        <li><a href="/events">Events</a></li>
+        <li><a href="/resources">Resources Hub</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-col">
+      <h4>Discover</h4>
+      <ul>
+        <li><a href="/team">Our Team</a></li>
+        <li><a href="/gallery">Gallery</a></li>
+        <li><a href="/contact">Contact Us</a></li>
+        <li><a href="https://github.com/mohi2006august/ACMVJIT" target="_blank" rel="noopener noreferrer">GitHub Repo</a></li>
+        <li><a href="https://www.instagram.com/acmvjit/?utm_source=ig_web_button_share_sheet" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="footer-bottom">
+    <div class="container bottom-flex">
+      <p>&copy; {year} ACM VJIT Student Chapter. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: linear-gradient(to bottom, #ffffff, #f8fafc);
+    border-top: 1px solid rgba(0, 114, 206, 0.1);
+    padding: 4rem 0 0;
+    margin-top: 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Subtle top accent line */
+  .footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--primary-color), transparent);
+    opacity: 0.5;
+  }
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 3rem;
+    margin-bottom: 3rem;
+  }
+
+  .brand-col h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    letter-spacing: -0.5px;
+  }
+
+  .brand-desc {
+    color: #555;
+    line-height: 1.6;
+    max-width: 350px;
+    font-size: 1.05rem;
+  }
+
+  .footer-col h4 {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+    font-weight: 700;
+    position: relative;
+    padding-bottom: 0.5rem;
+  }
+  
+  .footer-col h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 30px;
+    height: 2px;
+    background-color: var(--primary-color);
+  }
+
+  .footer-col ul {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    list-style: none;
+    padding: 0;
+  }
+
+  .footer-col a {
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    display: inline-block;
+  }
+
+  .footer-col a:hover {
+    color: var(--primary-color);
+    transform: translateX(4px);
+  }
+
+  .footer-bottom {
+    padding: 1.5rem 0;
+    border-top: 1px solid rgba(0, 114, 206, 0.1);
+    color: #64748b;
+    font-size: 0.9rem;
+    background: #f8fafc;
+  }
+
+  .bottom-flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  .designer-credit {
+    font-family: 'DM Mono', monospace;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .designer-credit a {
+    color: var(--primary-color);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .designer-credit a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 768px) {
+    .footer-container {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+    .bottom-flex {
+      flex-direction: column;
+      text-align: center;
+      justify-content: center;
+    }
+    .footer-col h4::after {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    .footer-col {
+      text-align: center;
+    }
+    .brand-desc {
+      margin: 0 auto;
+    }
+    .footer-col a:hover {
+      transform: translateX(0) scale(1.05);
+    }
+  }
+</style>

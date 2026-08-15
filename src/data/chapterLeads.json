@@ -1,0 +1,82 @@
+[
+  {
+    "name": "Ajay Nayak",
+    "role": "Chairperson",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786545207/20260409_115624_1_jl9zll.jpg"
+  },
+  {
+    "name": "V Nithin",
+    "role": "ViceChair",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544711/Nithin_arfnrh.jpg"
+  },
+  {
+    "name": "Jashwanth",
+    "role": "Treasurer",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544892/Jaswanth_cpcykm.jpg"
+  },
+  {
+    "name": "Ayush",
+    "role": "Secretary",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544876/Ayush_puu43d.png"
+  },
+  {
+    "name": "Mohammed Mohiuddin",
+    "role": "Web & Tech Lead",
+    "photo": ""
+  },
+  {
+    "name": "Tejaswini",
+    "role": "",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544735/Tejaswini__pks5tk.jpg"
+  },
+  {
+    "name": "Sathwika",
+    "role": "",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544721/N._Hema_Sathvika_urjkxn.jpg"
+  },
+  {
+    "name": "Srihitha",
+    "role": "",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544708/Srihitha__lhrfdz.jpg"
+  },
+  {
+    "name": "Sai Charan",
+    "role": "",
+    "photo": ""
+  },
+  {
+    "name": "Ruchika",
+    "role": "",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544708/Rushika_Reddy_cuhsqc.jpg"
+  },
+  {
+    "name": "Tharun",
+    "role": "r",
+    "photo": ""
+  },
+  {
+    "name": "Srikanth",
+    "role": "",
+    "photo": ""
+  },
+  {
+    "name": "Lokesh",
+    "role": "",
+    "photo": ""
+  },
+  {
+    "name": "Vikas",
+    "role": "",
+    "photo": ""
+  },
+  {
+    "name": "M.Karthik",
+    "role": "Industry Relations Lead",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1786544753/karthik_kujvlm.jpg"
+  },
+  {
+    "name": "Uthkota Mohitha",
+    "role": "Alumni Relations Lead",
+    "photo": "https://res.cloudinary.com/dlz7901m4/image/upload/v1785072161/mohitha_fjyo4a.jpg"
+  }
+]

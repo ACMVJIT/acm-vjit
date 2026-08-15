@@ -5,7 +5,7 @@
     "enabled": true
   },
   "assets": {
-    "directory": "src"
+    "directory": "dist"
   },
   "compatibility_flags": [
     "nodejs_compat"

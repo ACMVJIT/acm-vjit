@@ -1,0 +1,612 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+  title="Resources & Learning Paths"
+  description="Master Data Structures, Algorithms, Full Stack Development, and AI/ML with free developer cheatsheets, study roadmaps, and tech resources from ACM VJIT."
+>
+
+  <div class="resources-page relative-z">
+    <div class="container py-16">
+      <div class="header-text text-center animate-fade-up">
+        <h1 class="page-title">Developer <span class="text-primary">Resources</span></h1>
+        <p class="subtitle">Accelerate your learning journey with our curated paths and tools.</p>
+      </div>
+
+      <!-- Learning Paths Container -->
+      <div class="glow-container animate-fade-up delay-1">
+        <h2 class="section-title">
+          <div class="title-icon-box" style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.15), rgba(139, 92, 246, 0.05)); color: #8b5cf6;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path></svg>
+          </div>
+          Learning Paths
+        </h2>
+        <div class="divider"></div>
+        <div class="list">
+          <a href="/roadmaps/dsa" class="list-item">
+            <span class="icon-arrow">›</span>
+            <span class="text">DSA Mastery Roadmap</span>
+            <span class="action">View</span>
+          </a>
+          <a href="/roadmaps/fullstack" class="list-item">
+            <span class="icon-arrow">›</span>
+            <span class="text">Full Stack Development</span>
+            <span class="action">View</span>
+          </a>
+          <a href="/roadmaps/aiml" class="list-item">
+            <span class="icon-arrow">›</span>
+            <span class="text">AI/ML Fundamentals</span>
+            <span class="action">View</span>
+          </a>
+          <a href="/roadmaps/devops" class="list-item">
+            <span class="icon-arrow">›</span>
+            <span class="text">DevOps & Cloud</span>
+            <span class="action">View</span>
+          </a>
+          <a href="/roadmaps/cp" class="list-item">
+            <span class="icon-arrow">›</span>
+            <span class="text">Competitive Programming</span>
+            <span class="action">View</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Dev Tools Container -->
+      <div class="glow-container mt-12 animate-fade-up delay-2">
+        <h2 class="section-title">
+          <div class="title-icon-box" style="background: linear-gradient(135deg, rgba(0, 114, 206, 0.15), rgba(0, 114, 206, 0.05)); color: #0072ce;">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+          </div>
+          Dev Tools & Cheatsheets
+        </h2>
+        <div class="divider"></div>
+        <div class="grid-layout">
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(241, 80, 47, 0.1); color: #f1502f;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 14v4M15 14a2 2 0 100-4 2 2 0 000 4zM9 10a2 2 0 100-4 2 2 0 000 4zm0 0v8a2 2 0 100 4 2 2 0 000-4v-8z"></path></svg>
+              </div>
+              <h3 class="card-title">Git Commands</h3>
+            </div>
+            <p class="card-desc">Master version control with this quick reference for branches, merges, and remotes.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/git" class="action">View Guide</a>
+              <a href="/cheatsheets/git?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+          
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(0, 0, 0, 0.1); color: #000;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              </div>
+              <h3 class="card-title">Linux Terminal</h3>
+            </div>
+            <p class="card-desc">Essential bash commands for navigation, permissions, and process management.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/linux" class="action">View Guide</a>
+              <a href="/cheatsheets/linux?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(36, 150, 237, 0.1); color: #2496ed;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"></path><line x1="4" y1="22" x2="4" y2="15"></line></svg>
+              </div>
+              <h3 class="card-title">Docker Reference</h3>
+            </div>
+            <p class="card-desc">Containers, images, and docker-compose commands for rapid deployment.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/docker" class="action">View Guide</a>
+              <a href="/cheatsheets/docker?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(51, 103, 145, 0.1); color: #336791;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </div>
+              <h3 class="card-title">SQL Patterns</h3>
+            </div>
+            <p class="card-desc">Common queries, joins, and aggregations for relational database mastery.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/sql" class="action">View Guide</a>
+              <a href="/cheatsheets/sql?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(247, 223, 30, 0.15); color: #d4b800;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3 class="card-title">JavaScript ES6+</h3>
+            </div>
+            <p class="card-desc">Modern JS features, array methods, promises, and destructuring.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/javascript" class="action">View Guide</a>
+              <a href="/cheatsheets/javascript?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(97, 218, 251, 0.15); color: #00a4d3;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </div>
+              <h3 class="card-title">React.js Core</h3>
+            </div>
+            <p class="card-desc">Hooks, state management, context API, and component lifecycles.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/react" class="action">View Guide</a>
+              <a href="/cheatsheets/react?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(55, 118, 171, 0.1); color: #3776ab;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l4.5 3v6l-4.5 3-4.5-3V5z"></path><path d="M12 22l-4.5-3v-6l4.5-3 4.5 3v6z"></path></svg>
+              </div>
+              <h3 class="card-title">Python 3 Basics</h3>
+            </div>
+            <p class="card-desc">List comprehensions, dictionaries, and standard library essentials.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/python" class="action">View Guide</a>
+              <a href="/cheatsheets/python?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+          
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(228, 77, 38, 0.1); color: #e44d26;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              </div>
+              <h3 class="card-title">CSS Grid & Flexbox</h3>
+            </div>
+            <p class="card-desc">Visual layouts, alignment, and responsive design properties.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/css" class="action">View Guide</a>
+              <a href="/cheatsheets/css?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+          
+          <div class="resource-card">
+            <div class="card-header">
+              <div class="card-icon" style="background: rgba(139, 92, 246, 0.1); color: #8b5cf6;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              </div>
+              <h3 class="card-title">Regex Patterns</h3>
+            </div>
+            <p class="card-desc">Quickly craft regular expressions for validation and parsing.</p>
+            <div class="card-actions">
+              <a href="/cheatsheets/regex" class="action">View Guide</a>
+              <a href="/cheatsheets/regex?print=true" class="action-icon" title="Download PDF">↓</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</Layout>
+
+<script>
+
+  function initScrollAnimations() {
+    const observerOptions = {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.animate-fade-up').forEach(el => {
+      observer.observe(el);
+    });
+  }
+  
+  document.addEventListener('DOMContentLoaded', () => {
+    initScrollAnimations();
+  });
+  document.addEventListener('astro:page-load', () => {
+    initScrollAnimations();
+  });
+</script>
+
+<style>
+  .relative-z {
+    position: relative;
+    z-index: 10;
+  }
+
+  /* --- Core Page Theme --- */
+  .resources-page {
+    min-height: calc(100vh - 80px);
+    padding: 4rem 0;
+  }
+
+  /* --- Header --- */
+  .header-text {
+    margin-bottom: 4rem;
+  }
+
+  .page-title {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #1a1a1a;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+    color: #555;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* --- Glow Containers (White Glassmorphism Theme) --- */
+  .glow-container {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid rgba(0, 114, 206, 0.2);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow: 0 10px 40px rgba(0, 114, 206, 0.08), inset 0 0 20px rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(15px);
+    max-width: 850px;
+    margin: 0 auto;
+    transition: all 0.4s ease;
+  }
+
+  .glow-container:hover {
+    border-color: rgba(0, 114, 206, 0.4);
+    box-shadow: 0 15px 50px rgba(0, 114, 206, 0.12), inset 0 0 25px rgba(255, 255, 255, 0.8);
+    transform: translateY(-5px);
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  .title-icon-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+  }
+
+  .divider {
+    height: 2px;
+    background: linear-gradient(90deg, #0072CE 0%, rgba(0, 114, 206, 0.1) 100%);
+    margin-bottom: 2rem;
+    border-radius: 2px;
+  }
+
+  /* --- List Items --- */
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .list-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border: 1px solid rgba(0, 114, 206, 0.15);
+    border-radius: 12px;
+    padding: 1.25rem 2rem;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+  }
+
+  .list-item::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: #0072CE;
+    transform: scaleY(0);
+    transition: transform 0.3s ease;
+    transform-origin: center;
+  }
+
+  .list-item:hover {
+    background: #f8fafc;
+    border-color: rgba(0, 114, 206, 0.3);
+    transform: translateX(8px);
+    box-shadow: 0 8px 20px rgba(0, 114, 206, 0.1);
+  }
+
+  .list-item:hover::before {
+    transform: scaleY(1);
+  }
+
+  .icon-arrow {
+    color: #0072CE;
+    font-size: 1.5rem;
+    line-height: 1;
+    margin-right: 1.5rem;
+    font-weight: 400;
+  }
+
+  .text {
+    color: #333;
+    font-size: 1.1rem;
+    font-weight: 600;
+    flex-grow: 1;
+    transition: color 0.3s ease;
+  }
+
+  .list-item:hover .text {
+    color: #0072CE;
+  }
+
+  /* --- Card Grid Layout --- */
+  .grid-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .resource-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 24px;
+    padding: 2rem;
+    transition: all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 
+      0 10px 30px rgba(0, 0, 0, 0.04), 
+      inset 0 0 0 1px rgba(255, 255, 255, 0.5);
+  }
+
+  .resource-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--primary-color), #00d2ff, #8b5cf6, var(--primary-color));
+    background-size: 300% 100%;
+    transform: scaleX(0);
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+    transform-origin: left;
+  }
+
+  .resource-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    background: rgba(255, 255, 255, 0.95);
+    box-shadow: 
+      0 30px 60px rgba(0, 114, 206, 0.12),
+      0 10px 20px rgba(0, 0, 0, 0.05),
+      inset 0 0 0 1px rgba(255, 255, 255, 1);
+    border-color: rgba(0, 114, 206, 0.3);
+    z-index: 10;
+  }
+
+  .resource-card:hover::before {
+    transform: scaleX(1);
+    animation: gradientMove 3s linear infinite;
+  }
+
+  @keyframes gradientMove {
+    0% { background-position: 100% 0; }
+    100% { background-position: -100% 0; }
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+  }
+
+  .card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.06);
+    transition: transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .resource-card:hover .card-icon {
+    transform: scale(1.1) rotate(-5deg);
+  }
+
+  .card-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+  }
+
+  .card-desc {
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+  }
+
+  .card-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-top: 1px solid rgba(0,0,0,0.05);
+    padding-top: 1rem;
+  }
+
+  .action {
+    color: var(--primary-color);
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    text-decoration: none;
+  }
+
+  .action:hover {
+    color: #005599;
+  }
+
+  .action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(0, 114, 206, 0.1);
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.2, 0.8, 0.2, 1);
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 114, 206, 0.15);
+  }
+
+  .action-icon:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: translateY(-4px) scale(1.1);
+    box-shadow: 0 10px 20px rgba(0, 114, 206, 0.3);
+  }
+
+  /* --- Designer Badge --- */
+  .designer-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.25rem;
+    border-radius: 50px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 114, 206, 0.15);
+    box-shadow: 0 4px 15px rgba(0, 114, 206, 0.05);
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .designer-badge::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.8), transparent);
+    transition: left 0.5s ease;
+  }
+
+  .designer-badge:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 114, 206, 0.15), 0 0 0 2px rgba(0, 114, 206, 0.1);
+    border-color: rgba(0, 114, 206, 0.4);
+    background: rgba(255, 255, 255, 0.95);
+  }
+  
+  .designer-badge:hover::before {
+    left: 100%;
+  }
+
+  .designer-text {
+    color: #64748b;
+    font-family: 'DM Mono', monospace;
+    font-size: 0.75rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .designer-name {
+    background: linear-gradient(135deg, var(--primary-color), #00a1e0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 0.9rem;
+    letter-spacing: 0.02em;
+  }
+  
+  .designer-icon {
+    transition: transform 0.3s ease;
+    color: var(--primary-color);
+  }
+  
+  .designer-badge:hover .designer-icon {
+    transform: translateX(4px);
+  }
+
+  /* --- Animations --- */
+  .animate-fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  
+  .animate-fade-up.visible {
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .delay-1 { animation-delay: 0.15s; }
+  .delay-2 { animation-delay: 0.3s; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .mt-12 { margin-top: 3rem; }
+
+  @media (max-width: 768px) {
+    .page-title { font-size: 2.5rem; }
+    .glow-container { padding: 1.5rem; margin: 0 1rem; }
+    .list-item { padding: 1rem; }
+    .icon-arrow { margin-right: 0.75rem; }
+    .text { font-size: 1rem; }
+    .action { padding: 0.4rem 0.8rem; font-size: 0.8rem; }
+  }
+</style>

@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "acm-launchpad-2026",
+    "title": "ACM Launchpad",
+    "status": "past",
+    "category": "Orientation & Ideathon",
+    "categoryColor": "#00b4d8",
+    "categoryBg": "rgba(0, 180, 216, 0.15)",
+    "date": "2026-04-08",
+    "dateDisplay": "08 APR '26",
+    "shortDesc": "Our flagship inaugural event welcoming the new batch to the ACM VJIT chapter — featuring a freshmen ideathon to spark innovation from day one.",
+    "fullDesc": "ACM Launchpad was our flagship inaugural event that officially welcomed the new batch of CSE(AI&ML) students into the ACM VJIT family. The event began with an electrifying orientation session where chapter leads introduced the vision, mission, and opportunities that ACM VJIT offers throughout the year.\n\nThe highlight of the day was an introductory Ideathon where freshmen, many attending their very first college event, were challenged to brainstorm tech-driven solutions for real campus problems. Teams presented their ideas with raw enthusiasm, and the energy in the auditorium was absolutely electric.\n\nWith hundreds of new minds joining our community, ACM Launchpad set the tone for a year of innovation, collaboration, and technical excellence.",
+    "venue": "Main Auditorium",
+    "photo": "/images/acm-launchpad.png",
+    "posterBgFrom": "#020813",
+    "posterBgTo": "#0b1528",
+    "accentColor": "#0072ce",
+    "accentColorLight": "#38bdf8",
+    "accentGlow": "rgba(56, 189, 248, 0.25)",
+    "registerLink": null,
+    "winners": [
+      {
+        "place": "1st Place",
+        "emoji": "🥇",
+        "name": "Team Alpha"
+      },
+      {
+        "place": "Runner Up",
+        "emoji": "🥈",
+        "name": "Innovators"
+      }
+    ],
+    "stats": [
+      {
+        "value": "200+",
+        "label": "Participants"
+      },
+      {
+        "value": "40+",
+        "label": "Teams"
+      },
+      {
+        "value": "1 Day",
+        "label": "Duration"
+      }
+    ]
+  },
+  {
+    "slug": "retro-computer-workshop",
+    "title": "Build & Deploy $5,000 3D Animated Website",
+    "status": "upcoming",
+    "category": "Hands-on Workshop",
+    "categoryColor": "#a855f7",
+    "categoryBg": "rgba(168, 85, 247, 0.15)",
+    "date": "2026-08-22",
+    "dateDisplay": "22 AUG '26",
+    "shortDesc": "Learn to build and deploy a $5,000-worth 3D animated website in one day using Google Flow, Google Antigravity, Google Stitch, and modern deployment tools.",
+    "fullDesc": "Join us for the most ambitious workshop ACM VJIT has ever hosted — a full-day, hands-on deep dive into creating stunning 3D animated websites from scratch.\n\nTools covered: Google Flow, Google Antigravity, Google Stitch, External UI Libraries, Github and Vercel.",
+    "venue": "C-Block Lab 3",
+    "photo": null,
+    "posterBgFrom": "#050510",
+    "posterBgTo": "#0a0520",
+    "accentColor": "#8b5cf6",
+    "accentColorLight": "#c084fc",
+    "accentGlow": "rgba(139, 92, 246, 0.3)",
+    "registerLink": null,
+    "winners": [],
+    "stats": [
+      {
+        "value": "140",
+        "label": "Seats Available"
+      },
+      {
+        "value": "1 Day",
+        "label": "Duration"
+      }
+    ]
+  }
+]
